@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comment Review Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>Comment Review Dashboard</h1>
+            <p>Manage and review comments from the JSONPlaceholder API</p>
+        </header>
+
+        <div class="controls">
+            <button id="loadBtn" class="btn btn-primary">Load Comments</button>
+            <button id="clearBtn" class="btn btn-secondary">Clear All</button>
+        </div>
+
+        <div id="commentsContainer" class="comments-grid">
+            <div class="loading-spinner" id="loadingSpinner" style="display: none;">
+                <p>Loading comments...</p>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <p>&copy; 2024 Comment Review Dashboard. API: JSONPlaceholder</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
