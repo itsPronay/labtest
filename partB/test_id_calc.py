@@ -2,7 +2,6 @@
 #
 # pytest doesn't recognize this file 
 # if we put the code in any other file for some rason
-#
 def sum_of_odds_from_id(student_id):
 
     split = student_id.split()
